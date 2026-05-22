@@ -1,0 +1,22 @@
+# Data files
+*.jsonl
+*.csv
+final_results.txt
+
+# Classification checkpoints
+*_checkpoint.json
+classify_checkpoint.json
+classify_x_checkpoint_*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
